@@ -20,4 +20,4 @@ Looking for a **4-month internship (May–Aug 2027)** as a **Data Scientist / AI
 Python Data Associate (DataCamp) · Celonis Foundations
 
 ## Contact
-[LinkedIn]([www.linkedin.com/in/maximilien-muller14042005](https://www.linkedin.com/in/maximilien-muller14042005)) · maximilien.muller@edu.esiee.fr
+[LinkedIn](https://www.linkedin.com/in/maximilien-muller14042005) · maximilien.muller@edu.esiee.fr
