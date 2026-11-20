@@ -11,10 +11,12 @@ Looking for a **4-month internship (May–Aug 2027)** as a **Data Scientist / AI
 - **[smiling-or-not-cnn](https://github.com/maximilien-muller1/smiling-or-not-cnn)** — CNN trained from scratch, 94–96 % validation accuracy.
 
 ## Skills
-- **Languages:** Python, SQL, MATLAB
-- **ML / AI:** scikit-learn, TensorFlow / Keras, LLM APIs
-- **Data:** pandas, NumPy, SQLAlchemy, Pydantic, Dash / Plotly, Streamlit
-- **Tools:** Git, Linux, pytest, mypy, ruff
+- **Languages:** Python, SQL, C, MATLAB
+- **LLM / GenAI:** local LLMs with Ollama, OpenAI-compatible APIs, prompt design, inference benchmarking (latency, throughput, time to first token)
+- **ML / Deep learning:** scikit-learn, TensorFlow / Keras (CNN, UNet), YOLOv8
+- **Data:** pandas, NumPy, SQLAlchemy, SQLite, Pydantic, Dash / Plotly, Streamlit, GeoPandas
+- **Engineering:** Git, Linux, pytest, mypy, ruff, uv
+- **Embedded:** Raspberry Pi, Arduino, ARM microcontrollers
 
 ## Certifications
 Python Data Associate (DataCamp) · Celonis Foundations
