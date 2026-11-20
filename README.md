@@ -15,7 +15,7 @@ Looking for a **4-month internship (May–Aug 2027)** as a **Data Scientist / AI
 - **LLM / GenAI:** local LLMs with Ollama, OpenAI-compatible APIs, prompt design, inference benchmarking (latency, throughput, time to first token)
 - **ML / Deep learning:** scikit-learn, TensorFlow / Keras (CNN, UNet), YOLOv8
 - **Data:** pandas, NumPy, SQLAlchemy, SQLite, Pydantic, Dash / Plotly, Matplotlib, GeoPandas
-- **Engineering:** Git, Linux, pytest, mypy, ruff, uv
+- **Engineering:** Git, Linux, Docker, pytest, mypy, ruff, uv
 
 ## Certifications
 Python Data Associate (DataCamp) · Celonis Foundations
