@@ -4,16 +4,16 @@
 Looking for a **4-month internship (May–Aug 2027)** as a **Data Scientist / AI Engineer**: machine learning, generative AI, quantitative analysis.
 
 ## Featured projects
+- 🚧 **[slm-plc-bench](https://github.com/maximilien-muller1/slm-plc-bench)** *(in progress)* — Can small local LLMs write reliable PLC code (IEC 61131-3 Structured Text)? Benchmark of small open-weight models (Ollama) vs a large API model, with automatic verification, repair loop and small→large cascade; measures success rate, cost per successful task, latency and memory.
 - **[dette-communes-politique](https://github.com/maximilien-muller1/dette-communes-politique)** — Does the mayor's political side affect municipal debt? Open-data pipeline (35,000 municipalities, SQLite, Pydantic), Dash dashboard and regression. Pair project.
 - **[unet-artificialisation-saclay](https://github.com/maximilien-muller1/unet-artificialisation-saclay)** — UNet segmentation of Sentinel-2 imagery to measure land artificialisation around Paris-Saclay (mIoU 0.73).
-- **[Financial-Risk-Dashboard](https://github.com/maximilien-muller1/Financial-Risk-Dashboard)** — Volatility, drawdown, VaR with Kupiec backtest, Monte Carlo bootstrap, DCA vs Lump Sum.
 - **Veesion** — Assistive navigation system for visually impaired people. Jury Prize, Future Engineering Award 2026.
 - **[smiling-or-not-cnn](https://github.com/maximilien-muller1/smiling-or-not-cnn)** — CNN trained from scratch, 94–96 % validation accuracy.
 
 ## Skills
 - **Languages:** Python, SQL, MATLAB
 - **ML / AI:** scikit-learn, TensorFlow / Keras, LLM APIs
-- **Data:** pandas, nympy, SQLAlchemy, Pydantic, Dash / Plotly, Streamlit
+- **Data:** pandas, NumPy, SQLAlchemy, Pydantic, Dash / Plotly, Streamlit
 - **Tools:** Git, Linux, pytest, mypy, ruff
 
 ## Certifications
